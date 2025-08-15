@@ -1,2 +1,2 @@
-Name: Reiner Jan Tolentino (Team A)
+Name: Reiner Jan Tolentino
 Date: August 15, 2025
